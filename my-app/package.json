@@ -1,0 +1,28 @@
+{
+   "name": "my-app",
+   "module": "index.ts",
+   "type": "module",
+   "private": true,
+   "scripts": {
+      "dev": "bun run index.ts",
+      "format": "prettier --write ."
+   },
+   "devDependencies": {
+      "@types/bun": "latest",
+      "@types/node": "^26.6.6",
+      "concurrently": "^10.0.7",
+      "prettier": "^3.10.1"
+   },
+   "peerDependencies": {
+      "typescript": "^7"
+   },
+   "workspaces": [
+      "packages/*"
+   ],
+   "dependencies": {
+      "openai": "^7.62.0",
+      "react-hook-form": "^7.92.0",
+      "react-markdown": "^10.1.0",
+      "zod": "^4.6.7"
+   }
+}
